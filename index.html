@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aziz - Health Informatics student in Munich</title>
+<meta name="description" content="Health Informatics student at TH Deggendorf in Munich. Backend and data projects with Python, FastAPI and PostgreSQL. Looking for a Werkstudent role or internship in data, AI or backend development.">
+<style>
+:root {
+  --paper: #EDF2F0;
+  --ink: #16262B;
+  --muted: #51666B;
+  --line: #C5D3D0;
+  --signal: #0E6B73;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #0F1A1F;
+    --ink: #E4EEEC;
+    --muted: #93A8AC;
+    --line: #25383E;
+    --signal: #5FC6CC;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+a { color: var(--signal); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 3px solid var(--signal); outline-offset: 3px; border-radius: 2px; }
+.wrap { max-width: 62rem; margin: 0 auto; padding: 0 1.5rem; }
+
+header.top { padding: 4.5rem 0 1rem; }
+h1 {
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: clamp(2.6rem, 7vw, 4.6rem);
+  line-height: 1.04;
+  letter-spacing: -0.015em;
+  margin: 0 0 1.25rem;
+}
+.lead { max-width: 38rem; font-size: 1.2rem; color: var(--ink); margin: 0 0 0.9rem; }
+.seeking { max-width: 38rem; margin: 0; color: var(--muted); }
+.seeking strong { color: var(--ink); font-weight: 600; }
+
+figure.chart { margin: 3rem 0 0; }
+.night { width: 100%; height: auto; display: block; overflow: visible; }
+.night .g { stroke: var(--line); stroke-width: 1; opacity: .55; }
+.night .gm { opacity: 1; }
+.night .ax { fill: var(--muted); font: 12px var(--sans); font-variant-numeric: tabular-nums; }
+.night .trace {
+  fill: none; stroke: var(--signal); stroke-width: 3; stroke-linejoin: round; stroke-linecap: square;
+  stroke-dasharray: 1; stroke-dashoffset: 0;
+  animation: draw 2.6s cubic-bezier(.4, .1, .2, 1) 0.2s both;
+}
+@keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+figcaption { color: var(--muted); font-size: .875rem; margin-top: .5rem; }
+
+section { padding: 3.5rem 0 0; }
+h2 { font-family: var(--serif); font-weight: 600; font-size: 1.7rem; margin: 0 0 1.25rem; letter-spacing: -0.005em; }
+
+.projects { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.projects li {
+  display: grid; grid-template-columns: 17rem 1fr; gap: .25rem 2rem;
+  padding: 1.35rem 0; border-bottom: 1px solid var(--line);
+}
+.projects h3 { margin: 0; font-size: 1.1rem; font-weight: 600; }
+.projects .stack { margin: .2rem 0 0; color: var(--muted); font-size: .9rem; }
+.projects p { margin: 0; max-width: 36rem; }
+
+dl.stack-list { margin: 0; border-top: 1px solid var(--line); }
+dl.stack-list div {
+  display: grid; grid-template-columns: 17rem 1fr; gap: .25rem 2rem;
+  padding: .9rem 0; border-bottom: 1px solid var(--line);
+}
+dl.stack-list dt { font-weight: 600; }
+dl.stack-list dd { margin: 0; }
+
+ul.plain { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+ul.plain li { padding: .9rem 0; border-bottom: 1px solid var(--line); }
+ul.plain span { color: var(--muted); }
+
+.contact p { margin: 0 0 .5rem; }
+footer { padding: 4rem 0 3rem; color: var(--muted); font-size: .9rem; }
+
+@media (max-width: 40rem) {
+  header.top { padding-top: 3rem; }
+  .projects li, dl.stack-list div { grid-template-columns: 1fr; }
+  .night .ax { font-size: 27px; }
+  .night .trace { stroke-width: 6; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .night .trace { animation: none; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="top">
+  <h1>Hi, I'm Aziz</h1>
+  <p class="lead">Health Informatics student (5th semester) at TH Deggendorf, based in Munich. I build backend and data projects with Python, FastAPI and PostgreSQL, and I'm learning machine learning and AI with a focus on health tech.</p>
+  <p class="seeking"><strong>Looking for:</strong> a Werkstudent role or mandatory internship in data, AI or backend development in Munich.</p>
+  <figure class="chart">
+    <svg class="night" viewBox="0 0 960 240" role="img" aria-labelledby="nt nd"><title id="nt">One night of sleep stages</title><desc id="nd">Illustration of a sleep stage chart from 23:00 to 07:00, stepping between wake, REM, light and deep sleep.</desc><line x1="96.0" y1="14" x2="96.0" y2="204" class="g gm"/><line x1="201.0" y1="14" x2="201.0" y2="204" class="g"/><line x1="306.0" y1="14" x2="306.0" y2="204" class="g gm"/><line x1="411.0" y1="14" x2="411.0" y2="204" class="g"/><line x1="516.0" y1="14" x2="516.0" y2="204" class="g gm"/><line x1="621.0" y1="14" x2="621.0" y2="204" class="g"/><line x1="726.0" y1="14" x2="726.0" y2="204" class="g gm"/><line x1="831.0" y1="14" x2="831.0" y2="204" class="g"/><line x1="936.0" y1="14" x2="936.0" y2="204" class="g gm"/><line x1="96" y1="34" x2="936" y2="34" class="g gm"/><line x1="96" y1="84" x2="936" y2="84" class="g gm"/><line x1="96" y1="134" x2="936" y2="134" class="g gm"/><line x1="96" y1="184" x2="936" y2="184" class="g gm"/><text x="84" y="38" class="ax" text-anchor="end">Wake</text><text x="84" y="88" class="ax" text-anchor="end">REM</text><text x="84" y="138" class="ax" text-anchor="end">Light</text><text x="84" y="188" class="ax" text-anchor="end">Deep</text><text x="96.0" y="226" class="ax" text-anchor="middle">23:00</text><text x="306.0" y="226" class="ax" text-anchor="middle">01:00</text><text x="516.0" y="226" class="ax" text-anchor="middle">03:00</text><text x="726.0" y="226" class="ax" text-anchor="middle">05:00</text><text x="936.0" y="226" class="ax" text-anchor="middle">07:00</text><path class="trace" pathLength="1" d="M 96.0 34 H 122.2 V 134 H 174.8 V 184 H 279.8 V 134 H 306.0 V 84 H 358.5 V 134 H 411.0 V 184 H 489.8 V 134 H 542.2 V 84 H 621.0 V 134 H 647.2 V 34 H 663.0 V 134 H 726.0 V 84 H 831.0 V 134 H 883.5 V 34 H 936.0"/></svg>
+    <figcaption>One night of sleep stages, drawn as a hypnogram. An illustration, not real data.</figcaption>
+  </figure>
+</header>
+
+<main>
+<section id="projects">
+  <h2>Projects</h2>
+  <ul class="projects">
+    <li>
+      <div>
+        <h3><a href="https://github.com/azizi23507/SleepQualityAPI">Sleep Quality API</a></h3>
+        <p class="stack">Python, FastAPI, PostgreSQL, Docker Compose</p>
+      </div>
+      <p>REST API for sleep records with a scoring endpoint and API key authentication, deployed to Render.</p>
+    </li>
+    <li>
+      <div>
+        <h3><a href="https://github.com/azizi23507/sleep-monitoring">Sleep Monitoring System</a></h3>
+        <p class="stack">Raspberry Pi, Rust, Python, FHIR</p>
+      </div>
+      <p>Sleep monitoring with a Rust backend and a live dashboard. The health data is structured in FHIR and coded with LOINC.</p>
+    </li>
+    <li>
+      <div>
+        <h3><a href="https://github.com/azizi23507/ehr_system">EHR Information System</a></h3>
+        <p class="stack">PHP, SQL, JavaScript</p>
+      </div>
+      <p>Web system for patient records, appointments and medical documentation.</p>
+    </li>
+  </ul>
+</section>
+
+<section id="stack">
+  <h2>Tech stack</h2>
+  <dl class="stack-list">
+    <div><dt>Languages</dt><dd>Python, Rust, Java, SQL</dd></div>
+    <div><dt>Backend and databases</dt><dd>FastAPI, PostgreSQL, MySQL, SQLAlchemy, Pydantic</dd></div>
+    <div><dt>Data</dt><dd>NumPy, Pandas, Matplotlib, Jupyter</dd></div>
+    <div><dt>Tools and cloud</dt><dd>Docker, Git, GitHub, Linux, AWS, Raspberry Pi</dd></div>
+    <div><dt>Health IT standards</dt><dd>FHIR, HL7, LOINC, SNOMED CT, ICD-10, DICOM</dd></div>
+  </dl>
+</section>
+
+<section id="certifications">
+  <h2>Certifications and awards</h2>
+  <ul class="plain">
+    <li>AWS Certified Cloud Practitioner <span>(2026)</span></li>
+    <li>Award for Outstanding Academic Achievement, Health Informatics, TH Deggendorf <span>(2026)</span></li>
+    <li>Google IT Support Certificate</li>
+  </ul>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact</h2>
+  <p><a href="https://linkedin.com/in/abdul-aziz-azizi-5872871ba">LinkedIn</a></p>
+  <p><a href="https://github.com/azizi23507">GitHub</a></p>
+</section>
+</main>
+
+<footer>Aziz, Munich</footer>
+</div>
+</body>
+</html>
